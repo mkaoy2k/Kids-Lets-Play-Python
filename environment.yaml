@@ -11,7 +11,7 @@ dependencies:
   - openssl=3.0.14=h46256e1_0
   - python=3.12.4=hcd54a6c_1
   - readline=8.2=hca72f7f_0
-  - sqlite=3.45.3=h6c40b1e_0
+  - sqlite=3.50.2=hc8b0dd6_1
   - tk=8.6.14=h4d00af3_0
   - xz=5.4.6=h6c40b1e_1
   - zlib=1.2.13=h4b97444_1
