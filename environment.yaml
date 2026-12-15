@@ -1,4 +1,4 @@
-name: pex
+name: kid
 channels:
   - conda-forge
 dependencies:
@@ -41,4 +41,3 @@ dependencies:
       - urllib3==2.8.1
       - wheel==0.38.4
       - xlrd==2.0.1
-prefix: /Users/michaelkao/miniconda3/envs/pex
